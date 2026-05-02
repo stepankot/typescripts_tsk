@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    // Язык и окружение
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "commonjs",
+    
+    // Настройки вывода
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "removeComments": true,
+    
+    // Строгие проверки
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    
+    // Дополнительные полезные настройки
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
